@@ -44,7 +44,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
         switch self {
         case .yellow: 1.00
         case .green: 0.60
-        case .blue: 0.50
+        case .blue: 0.40
         case .skyBlue: 0.62
         case .pink: 1.00
         case .purple: 0.78
@@ -62,7 +62,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
         switch self {
         case .yellow: 0.90
         case .green: 0.87
-        case .blue: 0.70
+        case .blue: 0.62
         case .skyBlue: 0.86
         case .pink: 0.60
         case .purple: 0.58
