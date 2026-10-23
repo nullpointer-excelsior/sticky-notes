@@ -6,6 +6,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
     case yellow
     case green
     case blue
+    case skyBlue
     case pink
     case purple
     case orange
@@ -26,6 +27,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
         case .yellow: "Yellow"
         case .green: "Green"
         case .blue: "Blue"
+        case .skyBlue: "Sky Blue"
         case .pink: "Pink"
         case .purple: "Purple"
         case .orange: "Orange"
@@ -43,6 +45,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
         case .yellow: 1.00
         case .green: 0.60
         case .blue: 0.50
+        case .skyBlue: 0.62
         case .pink: 1.00
         case .purple: 0.78
         case .orange: 1.00
@@ -60,6 +63,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
         case .yellow: 0.90
         case .green: 0.87
         case .blue: 0.70
+        case .skyBlue: 0.86
         case .pink: 0.60
         case .purple: 0.58
         case .orange: 0.62
@@ -77,6 +81,7 @@ enum NoteColor: String, Codable, CaseIterable, Sendable, Hashable {
         case .yellow: 0.35
         case .green: 0.45
         case .blue: 0.95
+        case .skyBlue: 1.00
         case .pink: 0.78
         case .purple: 0.96
         case .orange: 0.20
